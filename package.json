@@ -1,0 +1,10 @@
+{
+  "name": "personal-site-fastapi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/validate.js",
+    "dev": "echo 'Run: uvicorn main:app --reload'"
+  },
+  "devDependencies": {}
+}
